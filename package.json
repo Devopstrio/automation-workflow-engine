@@ -1,0 +1,24 @@
+{
+  "name": "automation-workflow-engine",
+  "version": "1.0.0",
+  "description": "High-Performance TypeScript DAG Automation Workflow Orchestrator",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "test": "vitest run"
+  },
+  "keywords": [
+    "automation",
+    "workflow-engine",
+    "dag",
+    "orchestrator",
+    "typescript"
+  ],
+  "author": "Devopstrio",
+  "license": "UNLICENSED",
+  "devDependencies": {
+    "typescript": "^5.3.3",
+    "vitest": "^1.2.0"
+  }
+}

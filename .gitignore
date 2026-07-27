@@ -1,0 +1,16 @@
+# Node modules & build outputs
+node_modules/
+dist/
+*.tsbuildinfo
+
+# Test & coverage logs
+coverage/
+*.log
+
+# Environment files
+.env
+.env.local
+
+# IDE configuration
+.idea/
+.vscode/
